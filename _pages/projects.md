@@ -22,3 +22,7 @@ Example:
 ![team-8.gif](/assets/images/projects/team-8.gif){:class="img-final-projects"}
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
+
+![Caustic Canvas: Painting with Light](/assets/images/projects/team-8.png){:class="img-final-projects"}
+
+* [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
