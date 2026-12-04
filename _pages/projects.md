@@ -22,3 +22,7 @@ Example:
 ![team-8.gif](/assets/images/projects/team-8.gif){:class="img-final-projects"}
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
+
+![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
+
+* [**WebGPU Calligraphy**](https://github.com/zkelly1/CIS5650-FinalProject) -- [Zachary Kelly](https://github.com/zkelly1), [Shan Shan Wu](https://github.com/popi-x), [Darrel Dsouza](https://github.com/darreld081)
