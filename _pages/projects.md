@@ -31,3 +31,6 @@ Example:
 
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
+
+![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
+* [**Kernel City**](https://github.com/didrikwiigandersen/cis5650_final_project) -- [Didrik Wiig-Andersen](https://github.com/didrikwiigandersen), [Rayyan Shaik](https://github.com/rayyanshaik2022), [Rithik Rajaram](https://github.com/RithikR)
