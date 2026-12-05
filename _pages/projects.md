@@ -31,3 +31,6 @@ Example:
 
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
+
+![team-16.gif](/assets/images/projects/team-16.gif){:class="img-final-projects"}
+* [**Adaptive Cluster Rendering**](https://github.com/KING0FISH/AdaptiveClusterRendering) -- [Yingxuan Hu](https://github.com/KING0FISH), [Qingyao Tian](https://github.com/LetTucee-T), [Sau Lok Li](https://github.com/llok25)
