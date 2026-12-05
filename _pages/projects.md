@@ -31,3 +31,6 @@ Example:
 
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
+
+![team-11.gif](/assets/images/projects/team-11.gif){:class="img-final-projects"}
+* [**Paralleela Chess Zero**](https://github.com/Josh0323/Paralleela-Chess-Zero) -- [Ethan Yang](https://github.com/eyang72004), [Gordon Kim](https://github.com/rlarkdfus), [Josh Kim](https://github.com/Josh0323/)
