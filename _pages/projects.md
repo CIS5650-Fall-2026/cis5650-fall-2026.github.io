@@ -31,3 +31,6 @@ Example:
 
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
+
+![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
+* [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
