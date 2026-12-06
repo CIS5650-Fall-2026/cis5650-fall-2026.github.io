@@ -31,3 +31,7 @@ Example:
 
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
+
+
+![team-17.png](/assets/images/projects/team-17.png){:class="img-final-projects"}
+* [**WebFGSR: Real-time Upscaling and Frame Generation for the Web**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Hangyu Zhang](https://github.com/Otaku-hy), [Weike Qian](https://github.com/ReV3nus), [Yikai Li](https://github.com/sqqqqqqs)
