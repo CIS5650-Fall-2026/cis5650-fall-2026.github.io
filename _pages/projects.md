@@ -23,6 +23,9 @@ Example:
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
 
+![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
+* [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
+
 ![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
 * [**WebGPU Calligraphy**](https://github.com/zkelly1/CIS5650-FinalProject) -- [Zachary Kelly](https://github.com/zkelly1), [Shan Shan Wu](https://github.com/popi-x), [Darrel Dsouza](https://github.com/darreld081)
 
