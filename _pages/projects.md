@@ -46,3 +46,6 @@ Example:
 
 ![team-14.gif](/assets/images/projects/team-14.gif){:class="img-final-projects"}
 * [**Lightning Rendering and Thunder Simulation**]( https://github.com/rosekelly6400/lightning-simulation-and-rendering) -- [Rebecca Feng](https://github.com/beckyfeng08), [Thomas Lee](https://github.com/Tomlee03bu), [Rose Kelly](https://github.com/rosekelly6400)
+
+![team-16.gif](/assets/images/projects/team-16.gif){:class="img-final-projects"}
+* [**Adaptive Cluster Rendering**](https://github.com/KING0FISH/AdaptiveClusterRendering) -- [Yingxuan Hu](https://github.com/KING0FISH), [Qingyao Tian](https://github.com/LetTucee-T), [Sau Lok Li](https://github.com/llok25)
