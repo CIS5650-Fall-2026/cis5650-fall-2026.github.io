@@ -23,7 +23,7 @@ Example:
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
 
-![WebGPU Biome Simulator](/assets/images/projects/team-3.gif) {:class="img-final-projects"}
+![WebGPU Biome Simulator](/assets/images/projects/team-3.gif){:class="img-final-projects"}
 * [**WebGPU Biome Simulator**](https://github.com/webgpu-eco/webgpu-biome-sim) -- [Anna Dai](https://github.com/annaaaddddd), [Lilian Xiao](https://github.com/LilianXiao), [Ximing Luo](https://github.com/ximluo)
 
 ![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
