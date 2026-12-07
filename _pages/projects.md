@@ -32,6 +32,9 @@ Example:
 ![team-5.gif](/assets/images/projects/team-5.gif){:class="img-final-projects"}
 * [**GLYF: Web-based lightweight texture creator and loading library for web apps and games**](https://github.com/alicexliu/GLYF-WebGPU-texture-creator-library) -- [Andrea Gonzalez Varela](https://github.com/andrgv), [Alice Liu](https://github.com/alicexliu), [Christopher Yuen](https://github.com/cj-yuen), [Rin Fukuoka](https://github.com/rf1424)
 
+![team-7.gif](/assets/images/projects/team-7.gif){:class="img-final-projects"}
+* [**RayLiDAR: Adaptive GPU LiDAR Simulation with Hybrid Mesh + 2D Gaussians**](https://github.com/PennNonchalant/RayLiDAR) -- [Sizhe Liu](https://github.com/JamesLiu12), [Xuan Zhu](https://github.com/Ronan83), [Jing Huang](https://github.com/Stabil1ze)
+
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
