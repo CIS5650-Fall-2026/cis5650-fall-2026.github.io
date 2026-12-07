@@ -41,5 +41,8 @@ Example:
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
+![team-13.gif](/assets/images/projects/team-13.gif){:class="img-final-projects"}
+* [**CSG to HW RT**](https://github.com/nchortek/LMN-SDF-HW-RT) -- [Nathan Chortek](https://github.com/nchortek), [Luke Kwon](https://github.com/lukekwon98), [Mark Melkumyan](https://github.com/mmelkumyan)
+
 ![team-14.gif](/assets/images/projects/team-14.gif){:class="img-final-projects"}
 * [**Lightning Rendering and Thunder Simulation**]( https://github.com/rosekelly6400/lightning-simulation-and-rendering) -- [Rebecca Feng](https://github.com/beckyfeng08), [Thomas Lee](https://github.com/Tomlee03bu), [Rose Kelly](https://github.com/rosekelly6400)
