@@ -32,6 +32,6 @@ Example:
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
-![team-13.png](/assets/images/projects/team-13.git){:class="img-final-projects"}
+![team-13.gif](/assets/images/projects/team-13.gif){:class="img-final-projects"}
 * [**CSG to HW RT**](https://github.com/nchortek/LMN-SDF-HW-RT) -- [Nathan Chortek](https://github.com/nchortek), [Luke Kwon](https://github.com/lukekwon98), [Mark Melkumyan](https://github.com/mmelkumyan)
 
