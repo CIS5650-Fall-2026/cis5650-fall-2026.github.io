@@ -34,3 +34,7 @@ Example:
 
 ![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
 * [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
+
+![team-9-1.png](/assets/images/projects/team-9-1.png.gif){:class="img-final-projects"}
+![team-9-2.png](/assets/images/projects/team-9-2.png.gif){:class="img-final-projects"}
+* [**Distribu(o)cean: Efficient distributed system access for large scale complex simulation**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Veer Kakar](https://github.com/VeerKakar17), [Baron Ping-Yeh Hsieh](https://github.com/baronhsieh2005), [Nico Kong](https://github.com/neb-create)cis5650-fall-2026-
