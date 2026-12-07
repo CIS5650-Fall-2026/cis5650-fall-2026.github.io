@@ -45,7 +45,6 @@ Example:
 * [**Distribu(o)cean: Efficient distributed system access for large scale complex simulation**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Veer Kakar](https://github.com/VeerKakar17), [Baron Ping-Yeh Hsieh](https://github.com/baronhsieh2005), [Nico Kong](https://github.com/neb-create)
 
 ![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
-
 * [**Kernel City**](https://github.com/didrikwiigandersen/cis5650_final_project) -- [Didrik Wiig-Andersen](https://github.com/didrikwiigandersen), [Rayyan Shaik](https://github.com/rayyanshaik2022), [Rithik Rajaram](https://github.com/RithikR)
 
 ![team-11.gif](/assets/images/projects/team-11.gif){:class="img-final-projects"}
@@ -65,3 +64,6 @@ Example:
 
 ![team-16.gif](/assets/images/projects/team-16.gif){:class="img-final-projects"}
 * [**Adaptive Cluster Rendering**](https://github.com/KING0FISH/AdaptiveClusterRendering) -- [Yingxuan Hu](https://github.com/KING0FISH), [Qingyao Tian](https://github.com/LetTucee-T), [Sau Lok Li](https://github.com/llok25)
+
+![team-17.png](/assets/images/projects/team-17.png){:class="img-final-projects"}
+* [**WebFGSR: Real-time Upscaling and Frame Generation for the Web**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Hangyu Zhang](https://github.com/Otaku-hy), [Weike Qian](https://github.com/ReV3nus), [Yikai Li](https://github.com/sqqqqqqs)
