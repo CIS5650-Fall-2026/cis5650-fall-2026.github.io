@@ -23,6 +23,9 @@ Example:
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
 
+![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
+* [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
+
 ![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
 * [**WebGPU Calligraphy**](https://github.com/zkelly1/CIS5650-FinalProject) -- [Zachary Kelly](https://github.com/zkelly1), [Shan Shan Wu](https://github.com/popi-x), [Darrel Dsouza](https://github.com/darreld081)
 
@@ -32,5 +35,5 @@ Example:
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
-![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
-* [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
+![team-14.gif](/assets/images/projects/team-14.gif){:class="img-final-projects"}
+* [**Lightning Rendering and Thunder Simulation**]( https://github.com/rosekelly6400/lightning-simulation-and-rendering) -- [Rebecca Feng](https://github.com/beckyfeng08), [Thomas Lee](https://github.com/Tomlee03bu), [Rose Kelly](https://github.com/rosekelly6400)
