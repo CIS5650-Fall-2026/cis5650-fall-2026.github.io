@@ -26,6 +26,9 @@ Example:
 ![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
 * [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
 
+![WebGPU Biome Simulator](/assets/images/projects/team-3.gif){:class="img-final-projects"}
+* [**WebGPU Biome Simulator**](https://github.com/webgpu-eco/webgpu-biome-sim) -- [Anna Dai](https://github.com/annaaaddddd), [Lilian Xiao](https://github.com/LilianXiao), [Ximing Luo](https://github.com/ximluo)
+
 ![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
 * [**WebGPU Calligraphy**](https://github.com/zkelly1/CIS5650-FinalProject) -- [Zachary Kelly](https://github.com/zkelly1), [Shan Shan Wu](https://github.com/popi-x), [Darrel Dsouza](https://github.com/darreld081)
 
