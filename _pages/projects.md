@@ -41,7 +41,12 @@ Example:
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
+![team-9-1.png](/assets/images/projects/team-9-1.png.gif){:class="img-final-projects"}
+![team-9-2.png](/assets/images/projects/team-9-2.png.gif){:class="img-final-projects"}
+* [**Distribu(o)cean: Efficient distributed system access for large scale complex simulation**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Veer Kakar](https://github.com/VeerKakar17), [Baron Ping-Yeh Hsieh](https://github.com/baronhsieh2005), [Nico Kong](https://github.com/neb-create)
+
 ![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
+
 * [**Kernel City**](https://github.com/didrikwiigandersen/cis5650_final_project) -- [Didrik Wiig-Andersen](https://github.com/didrikwiigandersen), [Rayyan Shaik](https://github.com/rayyanshaik2022), [Rithik Rajaram](https://github.com/RithikR)
 
 ![team-11.gif](/assets/images/projects/team-11.gif){:class="img-final-projects"}
