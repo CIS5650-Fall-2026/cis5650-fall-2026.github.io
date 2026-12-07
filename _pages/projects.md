@@ -23,6 +23,10 @@ Example:
 * [**SurfelPlus: Real-time Global Illumination Based on Surfels**](https://github.com/WANG-Ruipeng/SurfelPlus) -- [Zhen Ren](https://github.com/ZhiQing-R), [Ruipeng Wang](https://github.com/WANG-Ruipeng), [Jinxiang Wang](https://github.com/JinxiangW)
 -->
 
+![team-1 gif](/assets/images/projects/team-1.gif){:class="img-final-projects"}
+
+* [Aquarius Engine: Real-Time GI w/ ORCA](https://github.com/SomeInternet/Aquarius-Engine) -- [T Fong](https://github.com/SomeInternet), [Jimin Choi](https://github.com/saordoe), [Kevin Du](https://github.com/kevinwd2401), [Yanfu Ou](https://github.com/YanfuOu)
+
 ![team-2.png](/assets/images/projects/team-2.png){:class="img-final-projects"}
 * [**LAZY: Large Scale Voxel Simulation and Rendering Engine**](https://github.com/zdragonite21/lazy) -- [Logan Dooley](https://github.com/LoganDooley), [Aidan Gideon](https://github.com/Aurcereal), [Yichen Huang](https://github.com/As7tesia), [Zachary Leong](https://github.com/zdragonite21)
 
