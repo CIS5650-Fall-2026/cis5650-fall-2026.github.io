@@ -41,11 +41,20 @@ Example:
 ![team-8.png](/assets/images/projects/team-8.png){:class="img-final-projects"}
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
+![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
+* [**Kernel City**](https://github.com/didrikwiigandersen/cis5650_final_project) -- [Didrik Wiig-Andersen](https://github.com/didrikwiigandersen), [Rayyan Shaik](https://github.com/rayyanshaik2022), [Rithik Rajaram](https://github.com/RithikR)
+
 ![team-11.gif](/assets/images/projects/team-11.gif){:class="img-final-projects"}
 * [**Paralleela Chess Zero**](https://github.com/Josh0323/Paralleela-Chess-Zero) -- [Ethan Yang](https://github.com/eyang72004), [Gordon Kim](https://github.com/rlarkdfus), [Josh Kim](https://github.com/Josh0323/)
+
+![team-12.png](/assets/images/projects/team-12.png){:class="img-final-projects"}
+* [**OOPS: Omni OptiX Particle Simulation**](https://github.com/ziqiu-wang/oops) -- [Ziqiu Wang](https://github.com/ziqiu-wang), [Walson Li](https://github.com/Walson124), [Grace Tan](https://github.com/grace866)
 
 ![team-13.gif](/assets/images/projects/team-13.gif){:class="img-final-projects"}
 * [**CSG to HW RT**](https://github.com/nchortek/LMN-SDF-HW-RT) -- [Nathan Chortek](https://github.com/nchortek), [Luke Kwon](https://github.com/lukekwon98), [Mark Melkumyan](https://github.com/mmelkumyan)
 
 ![team-14.gif](/assets/images/projects/team-14.gif){:class="img-final-projects"}
 * [**Lightning Rendering and Thunder Simulation**]( https://github.com/rosekelly6400/lightning-simulation-and-rendering) -- [Rebecca Feng](https://github.com/beckyfeng08), [Thomas Lee](https://github.com/Tomlee03bu), [Rose Kelly](https://github.com/rosekelly6400)
+
+![team-16.gif](/assets/images/projects/team-16.gif){:class="img-final-projects"}
+* [**Adaptive Cluster Rendering**](https://github.com/KING0FISH/AdaptiveClusterRendering) -- [Yingxuan Hu](https://github.com/KING0FISH), [Qingyao Tian](https://github.com/LetTucee-T), [Sau Lok Li](https://github.com/llok25)
