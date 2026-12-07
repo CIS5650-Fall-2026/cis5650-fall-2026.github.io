@@ -56,5 +56,8 @@ Example:
 ![team-14.gif](/assets/images/projects/team-14.gif){:class="img-final-projects"}
 * [**Lightning Rendering and Thunder Simulation**]( https://github.com/rosekelly6400/lightning-simulation-and-rendering) -- [Rebecca Feng](https://github.com/beckyfeng08), [Thomas Lee](https://github.com/Tomlee03bu), [Rose Kelly](https://github.com/rosekelly6400)
 
+![SM timeline of one diffusion transformer block: FastVideo runs 106 kernels in 64.7 ms, our megakernel runs it in one launch in 41.4 ms](/assets/images/projects/team-15.png){:class="img-final-projects"}
+* [**Faster AI Video Generation with Megakernels**](https://github.com/ischencheng/h3-megakernel) -- [Chen Cheng](https://github.com/ischencheng), [Ryan Morris](https://github.com/r19morris), [Neel Shejwalkar](https://github.com/nshejwalkar)
+
 ![team-16.gif](/assets/images/projects/team-16.gif){:class="img-final-projects"}
 * [**Adaptive Cluster Rendering**](https://github.com/KING0FISH/AdaptiveClusterRendering) -- [Yingxuan Hu](https://github.com/KING0FISH), [Qingyao Tian](https://github.com/LetTucee-T), [Sau Lok Li](https://github.com/llok25)
