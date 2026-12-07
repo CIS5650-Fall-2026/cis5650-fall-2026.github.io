@@ -44,6 +44,9 @@ Example:
 ![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
 * [**Kernel City**](https://github.com/didrikwiigandersen/cis5650_final_project) -- [Didrik Wiig-Andersen](https://github.com/didrikwiigandersen), [Rayyan Shaik](https://github.com/rayyanshaik2022), [Rithik Rajaram](https://github.com/RithikR)
 
+![team-11.gif](/assets/images/projects/team-11.gif){:class="img-final-projects"}
+* [**Paralleela Chess Zero**](https://github.com/Josh0323/Paralleela-Chess-Zero) -- [Ethan Yang](https://github.com/eyang72004), [Gordon Kim](https://github.com/rlarkdfus), [Josh Kim](https://github.com/Josh0323/)
+
 ![team-12.png](/assets/images/projects/team-12.png){:class="img-final-projects"}
 * [**OOPS: Omni OptiX Particle Simulation**](https://github.com/ziqiu-wang/oops) -- [Ziqiu Wang](https://github.com/ziqiu-wang), [Walson Li](https://github.com/Walson124), [Grace Tan](https://github.com/grace866)
 
