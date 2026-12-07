@@ -32,7 +32,7 @@ Example:
 ![Colorful ink landscape painted with WebGPU Calligraphy](/assets/images/projects/team-4.png){:class="img-final-projects"}
 * [**WebGPU Calligraphy**](https://github.com/zkelly1/CIS5650-FinalProject) -- [Zachary Kelly](https://github.com/zkelly1), [Shan Shan Wu](https://github.com/popi-x), [Darrel Dsouza](https://github.com/darreld081)
 
-![team-5.gif](/assets/images/projects/team-5.gif){:class="img-final-projects"}
+![team-5.gif](/assets/images/projects/team-5.png){:class="img-final-projects"}
 * [**GLYF: Web-based lightweight texture creator and loading library for web apps and games**](https://github.com/alicexliu/GLYF-WebGPU-texture-creator-library) -- [Andrea Gonzalez Varela](https://github.com/andrgv), [Alice Liu](https://github.com/alicexliu), [Christopher Yuen](https://github.com/cj-yuen), [Rin Fukuoka](https://github.com/rf1424)
 
 ![team-7.gif](/assets/images/projects/team-7.gif){:class="img-final-projects"}
@@ -42,7 +42,6 @@ Example:
 * [**Caustic Canvas: Painting with Light**](https://github.com/GuoRen0830/CausticCanvas) -- [Zi Yang](https://github.com/GuoRen0830), [Yunzhe Deng](https://github.com/yunzhedeng), [Qingying Li](https://github.com/HarperLi680)
 
 ![team-9-1.png](/assets/images/projects/team-9-1.png.gif){:class="img-final-projects"}
-![team-9-2.png](/assets/images/projects/team-9-2.png.gif){:class="img-final-projects"}
 * [**Distribu(o)cean: Efficient distributed system access for large scale complex simulation**](https://github.com/CIS5650final-WebFGSR/WebFGSR1) -- [Veer Kakar](https://github.com/VeerKakar17), [Baron Ping-Yeh Hsieh](https://github.com/baronhsieh2005), [Nico Kong](https://github.com/neb-create)
 
 ![team-10.png](/assets/images/projects/team-10.png){:class="img-final-projects"}
